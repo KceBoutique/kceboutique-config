@@ -1,6 +1,6 @@
-# KceBoutique
+# Kce Business
 
-KceBoutique est une application Android de gestion de boutiques : stocks,
+Kce Business est une application Android de gestion de boutiques : stocks,
 ventes, achats, clients, fournisseurs, opérations Mobile Money et tontines.
 
 L'application fonctionne hors ligne. Après connexion avec un compte Google,
