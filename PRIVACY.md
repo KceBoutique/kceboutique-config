@@ -1,4 +1,4 @@
-# Politique de confidentialité — KceBoutique
+# Politique de confidentialité — Kce Business
 Dernière mise à jour : 8 novembre 2026
 
 ## Données concernées
@@ -20,14 +20,14 @@ ni vendues, ni partagées avec des tiers, et aucune publicité n'est affichée.
 - Retirer l'accès : compte Google → Sécurité → Connexions avec Google / applications
   tierces. Cela supprime la sauvegarde sur Drive.
 - Désinstaller l'application supprime les données locales.
-- Pour faire supprimer votre e-mail du journal de connexion : [TON EMAIL DE CONTACT]
+- Pour faire supprimer votre e-mail du journal de connexion : [kpakodevelopeur@gmail.com]
 
 ## Contact
-[TON EMAIL DE CONTACT]
+[kpakodevelopeur@gmail.com]
 
 ---
-# Privacy Policy — KceBoutique (summary)
-KceBoutique is an Android shop-management app. It stores the user's business data
+# Privacy Policy — Kce Business (summary)
+Kce Business is an Android shop-management app. It stores the user's business data
 on the phone and backs it up in the app's hidden folder of the user's own Google
 Drive (scope drive.appdata), accessible only by the app. The developer logs the
 Google account e-mail and connection dates to manage access. Data is not sold or
